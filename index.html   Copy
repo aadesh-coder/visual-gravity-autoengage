@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual Gravity AutoEngage</title>
+<style>
+body {
+  background: #080808;
+  color: #F5F5F5;
+  font-family: Arial, sans-serif;
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 24px;
+  line-height: 1.8;
+}
+h1 { color: #00E5FF; }
+h2 { color: #FFB800; }
+a { color: #00E5FF; }
+footer {
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  padding-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>Visual Gravity AutoEngage</h1>
+<p>Where physics becomes art.</p>
+
+<h2>About the Application</h2>
+<p>Visual Gravity AutoEngage is a private,
+owner-operated YouTube channel management
+application designed exclusively for the
+Visual Gravity YouTube channel.</p>
+
+<h2>Application Features</h2>
+<ul>
+<li>Discover scheduled and published videos.</li>
+<li>Synchronize video metadata with Google Sheets.</li>
+<li>Generate relevant comment drafts using Google Gemini.</li>
+<li>Require manual approval before publishing comments.</li>
+<li>Prevent duplicate automated comments.</li>
+<li>Maintain operational logs and daily limits.</li>
+</ul>
+
+<h2>Google API Access</h2>
+<p>The application uses Google OAuth 2.0 and
+YouTube Data API v3 to access authorized channel
+information and publish owner-approved comments.</p>
+
+<p>It is not a public service and does not offer
+registration to external users.</p>
+
+<h2>Contact</h2>
+<p>Contact the developer through
+<a href="https://github.com/aadesh-coder">
+the developer's GitHub profile</a>.</p>
+
+<footer>
+<a href="privacy.html">Privacy Policy</a> |
+<a href="terms.html">Terms of Service</a> |
+<a href="https://www.youtube.com/@TheVisualGravity3D">
+YouTube Channel</a>
+<p>&copy; 2026 Visual Gravity.</p>
+</footer>
+
+</body>
+</html>
